@@ -154,6 +154,7 @@ setuptools.setup(
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.15",
         "Programming Language :: Python :: 3 :: Only",
         "Topic :: Scientific/Engineering",
         "Topic :: Scientific/Engineering :: Mathematics",
@@ -164,7 +165,7 @@ setuptools.setup(
     ],
     keywords="tensorflow io machine learning",
     packages=setuptools.find_packages(where=".", exclude=exclude),
-    python_requires=">=3.10, <3.13",
+    python_requires=">=3.10, <3.16",
     install_requires=install_requires,
     extras_require={
         "tensorflow": [require],
