@@ -881,6 +881,10 @@ http_archive(
 http_archive(
     name = "postgresql",
     build_file = "//third_party:postgresql.BUILD",
+    patch_args = ["-p1"],
+    patches = [
+        "//third_party:postgresql_strchrnul.patch",
+    ],
     sha256 = "9868c1149a04bae1131533c5cbd1c46f9c077f834f6147abaef8791a7c91b1a1",
     strip_prefix = "postgresql-12.1",
     urls = [
